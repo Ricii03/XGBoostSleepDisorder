@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+sleep-quality-env/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model files (uncomment jika tidak ingin push model files)
+# models/*.pkl
+# models/*.csv
+
+# Processed data (uncomment jika tidak ingin push processed data)
+# processed_data/*.csv
+
+# Logs
+*.log
+

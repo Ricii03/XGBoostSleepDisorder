@@ -1,0 +1,75 @@
+{
+  "test_results": {
+    "Random Forest": {
+      "Accuracy": 0.5909090909090909,
+      "F1_Score_Macro": 0.37142857142857144,
+      "F1_Score_Weighted": 0.5402597402597403,
+      "Precision": 0.34210526315789475,
+      "Recall": 0.40625
+    },
+    "XGBoost": {
+      "Accuracy": 0.6363636363636364,
+      "F1_Score_Macro": 0.5416666666666666,
+      "F1_Score_Weighted": 0.6363636363636364,
+      "Precision": 0.5416666666666666,
+      "Recall": 0.5416666666666666
+    },
+    "SVM": {
+      "Accuracy": 0.5909090909090909,
+      "F1_Score_Macro": 0.4545454545454546,
+      "F1_Score_Weighted": 0.5785123966942148,
+      "Precision": 0.4529411764705883,
+      "Recall": 0.4583333333333333
+    }
+  },
+  "cv_results": {
+    "Random Forest": {
+      "mean_accuracy": 0.7455384615384615,
+      "std_accuracy": 0.09080625059944383,
+      "mean_f1": 0.7411604943069474,
+      "std_f1": 0.08958276360330703
+    },
+    "XGBoost": {
+      "mean_accuracy": 0.6987692307692308,
+      "std_accuracy": 0.08822993091949675,
+      "mean_f1": 0.6959136705373588,
+      "std_f1": 0.08946778274868794
+    },
+    "SVM": {
+      "mean_accuracy": 0.8089230769230769,
+      "std_accuracy": 0.054335360134508584,
+      "mean_f1": 0.8038889345141653,
+      "std_f1": 0.058660208167926234
+    }
+  },
+  "training_times": {
+    "Random Forest": 0.13451266288757324,
+    "XGBoost": 0.0550694465637207,
+    "SVM": 0.009449958801269531
+  },
+  "best_model": "XGBoost",
+  "feature_columns": [
+    "Age",
+    "Sleep Duration",
+    "Quality of Sleep",
+    "Physical Activity Level",
+    "Stress Level",
+    "Heart Rate",
+    "Daily Steps",
+    "Systolic BP",
+    "Diastolic BP",
+    "Activity_per_Step",
+    "Gender_Male",
+    "Occupation_Office Worker",
+    "Occupation_Retired",
+    "Occupation_Student",
+    "BMI Category_Obese",
+    "BMI Category_Overweight",
+    "BMI Category_Underweight"
+  ],
+  "target_column": "Sleep Disorder",
+  "classes": [
+    "Insomnia",
+    "Sleep Apnea"
+  ]
+}
